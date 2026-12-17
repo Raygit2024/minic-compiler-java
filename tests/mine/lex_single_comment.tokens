@@ -1,0 +1,11 @@
+1 BOOL bool
+1 ID isValid 
+1 ASSIGN = 
+1 TRUE true
+1 SEMI ;
+3 BOOL bool
+3 ID isSleep 
+3 ASSIGN = 
+3 FALSE false
+3 SEMI ;
+4 EOF

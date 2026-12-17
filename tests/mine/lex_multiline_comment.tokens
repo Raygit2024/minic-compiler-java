@@ -1,0 +1,11 @@
+1 INT int
+1 ID apple_price 
+1 ASSIGN =
+1 NUM 200
+1 SEMI ;
+5 INT int
+5 ID mango_price
+5 ASSIGN =
+5 NUM 180
+5 SEMI ;
+6 EOF

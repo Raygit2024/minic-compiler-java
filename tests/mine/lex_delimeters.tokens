@@ -1,0 +1,17 @@
+1 INT int
+1 ID add
+1 LPAREN (
+1 INT int
+1 ID a
+1 COMMA ,
+1 INT int
+1 ID b
+1 RPAREN )
+1 LBRACE {
+2 RETURN return
+2 ID a
+2 PLUS +
+2 ID b
+2 SEMI ;
+3 RBRACE }
+3 EOF

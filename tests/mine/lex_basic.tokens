@@ -1,0 +1,6 @@
+1 INT int
+1 ID age
+1 ASSIGN =
+1 NUM 26
+1 SEMI ;
+2 EOF

@@ -1,0 +1,19 @@
+1 ID a
+1 LT <
+1 ID b
+2 ID a
+2 GT > 
+2 ID b
+3 ID a
+3 LE <=
+3 ID b
+4 ID a
+4 GE >=
+4 ID b
+5 ID a
+5 EQ ==
+5 ID b
+6 ID a
+6 NE !=
+6 ID b
+6 EOF

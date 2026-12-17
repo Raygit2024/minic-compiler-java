@@ -1,0 +1,26 @@
+1 INT int
+1 ID _count
+1 ASSIGN =
+1 NUM 100
+1 SEMI ;
+2 BOOL bool
+2 ID _isValid
+2 ASSIGN =
+2 TRUE true
+2 SEMI ;
+3 INT int 
+3 ID student
+3 ASSIGN =
+3 NUM 009
+3 SEMI ;
+4 INT int
+4 ID total_count
+4 ASSIGN =
+4 NUM 10
+4 SEMI ;
+5 INT int
+5 ID MAX_VALUE
+5 ASSIGN =
+5 NUM 100
+5 SEMI ;
+6 EOF
