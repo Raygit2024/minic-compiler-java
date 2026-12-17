@@ -1,7 +1,6 @@
 # AI-written version (TH1, Part C)
 
-Written by Claude (claude-opus-5-5, in the Claude Code desktop app) from `docs/SPEC.md`, 17 Dec 2026.
-So far only the lexer; `parse` is not implemented yet.
+Written by Claude (claude-opus-5-5, in the Claude Code desktop app) from `docs/SPEC.md`: the lexer on 17 Dec 2026, the parser on 18 Dec 2026.
 
 Build and run from the repository root:
 
