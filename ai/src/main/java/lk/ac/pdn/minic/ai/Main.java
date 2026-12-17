@@ -30,7 +30,7 @@ public final class Main {
             if (args[0].equals("tokens")) {
                 tokens.forEach(System.out::println);
             } else {
-                throw new MiniCError(tokens.get(0).line(), "AI parser not written yet");
+                System.out.println(SExp.print(new Parser(tokens).program()));
             }
         } catch (MiniCError e) {
             System.out.println(e.getMessage());
