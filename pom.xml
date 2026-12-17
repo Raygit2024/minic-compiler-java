@@ -12,6 +12,7 @@
 
     <modules>
         <module>minic</module>
+        <module>ai</module>
     </modules>
 
     <properties>
