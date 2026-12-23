@@ -1,0 +1,8 @@
+(program (func bool isEligible (params
+  (param int marks)
+  (param int attendance)
+)
+  (block
+    (return ( || (== marks 100) ( && (>= marks 50) (> attendance 80))))
+  )
+))

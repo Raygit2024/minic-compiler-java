@@ -1,0 +1,11 @@
+(program
+  (func int main (params)
+    (block
+      (var bool a true)
+      (var bool b false)
+      (var int x 0)
+      (if a (if b (expr (= x 1)) (expr (= x 2))))
+      (return x)
+    )
+  )
+)

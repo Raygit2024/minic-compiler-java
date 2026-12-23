@@ -1,0 +1,7 @@
+(program
+  (func int getAge (params)
+    (block
+      (return 26)
+    )
+  )
+)

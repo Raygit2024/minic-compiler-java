@@ -1,0 +1,10 @@
+(program
+  (func int main (params)
+  (block
+    (var int x (call getValue))
+    (var int y (call square x))
+    (var int z (call add x y))
+    (return (call add 5 (call multiply 2 3)))
+  )
+  )
+)

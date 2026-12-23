@@ -1,0 +1,9 @@
+(program
+  (func int main (params)
+  (block
+    (var int x 10)
+    (block)
+    (return x)
+  )
+  )
+)
