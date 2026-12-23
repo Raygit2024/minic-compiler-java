@@ -1,0 +1,10 @@
+(program
+  (func int main (params)
+    (block
+      (var int age)
+      (var int marks 90)
+      (var bool isValid true)
+      (return marks)
+    )
+  )
+)

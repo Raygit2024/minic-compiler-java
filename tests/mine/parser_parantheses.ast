@@ -1,0 +1,5 @@
+(program (func int main (params)
+  (block
+    (return (* (+ 1 2) 3))
+  )
+))

@@ -1,0 +1,14 @@
+(program
+  (func int main (params)
+    (block
+      (var int i 0)
+      (var int sum 0)
+      (while (< i 5) 
+      (block
+        (expr (= sum (+ sum i)))
+        (expr (= i (+ i 1)))
+      ))
+      (return sum)
+    )
+  )
+)
